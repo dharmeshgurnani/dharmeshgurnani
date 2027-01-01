@@ -1,4 +1,8 @@
-Making AI agents behave and enterprise commerce not suck.
+
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=dharmeshgurnani.dharmeshgurnani)
+
+### Making AI agents behave and enterprise commerce not suck.
 
 Currently building [CodeOtter](https://codeotter.io). Previously shipped SFCC storefronts for Honda, Nike, Under Armour, L'Oréal, Lancôme, Conair, and more.
 
@@ -13,4 +17,3 @@ Currently building [CodeOtter](https://codeotter.io). Previously shipped SFCC st
 
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dharmeshgurnani&theme=transparent"/>
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=dharmeshgurnani.dharmeshgurnani)
